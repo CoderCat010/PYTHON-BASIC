@@ -4,7 +4,6 @@
 # ut labore et dolore magna aliqua.'''
 # print(a)
 # print(a)
-# print(a)
 
 
 # checking is a character of string existed by in
