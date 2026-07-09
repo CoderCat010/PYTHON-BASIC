@@ -12,8 +12,6 @@
 # print('e' in x)
 # print('e' in x)
 # print('e' in x)
-# print('e' in x)
-# print('e' in x)
 
 # # checking is a character of string existed by if with in
 # x = 'hello'
