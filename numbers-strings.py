@@ -8,11 +8,20 @@
 # checking is a character of string existed by in
 # x = 'hello'
 # print('e' in x)
-# print('e' in x)
 
 # # checking is a character of string existed by if with in
 # x = 'hello'
 # if 'e' in x:
+#     print('yes')
+#     print('yes')
+#     print('yes')
+#     print('yes')
+#     print('yes')
+#     print('yes')
+#     print('yes')
+#     print('yes')
+#     print('yes')
+#     print('yes')
 #     print('yes')
 
 # # checking is a character of string existed by if not with in
