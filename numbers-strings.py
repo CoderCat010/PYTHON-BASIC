@@ -13,8 +13,6 @@
 # x = 'hello'
 # if 'e' in x:
 #     print('yes')
-#     print('yes')
-#     print('yes')
 
 # # checking is a character of string existed by if not with in
 # x = 'hello'
