@@ -3,6 +3,11 @@
 # sed do eiusmod tempor incididunt
 # ut labore et dolore magna aliqua.'''
 # print(a)
+# print(a)
+# print(a)
+# print(a)
+# print(a)
+# print(a)
 
 
 # checking is a character of string existed by in
@@ -28,11 +33,6 @@
 
 # # numbers methods
 # xy = abs(3)
-# print(xy)
-# print(xy)
-# print(xy)
-# print(xy)
-# print(xy)
 # print(xy)
 
 
